@@ -1,5 +1,5 @@
 ---
-status: active
+status: complete
 ---
 
 # ground-news-mcp
@@ -22,6 +22,8 @@ Done this session (2026-10-09), from the previous Next up list:
 - Server docstring tool names corrected.
 
 Earlier context: the RSC approach and the landscape check are in `docs/decisions.md` and the git log. Ground News has no official API or MCP; this is the only MCP returning the bias breakdown. It is a personal-use tool: rate-limited, cached, and not hosted as a service.
+
+As of 2026-12-23: Marked complete (Kon). Public and working; reopen if Ground News changes its page format.
 
 ## Next up
 
